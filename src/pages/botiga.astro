@@ -62,7 +62,19 @@ const perEmportar = [
     hrefRecollida: 'https://buy.stripe.com/bJe5kF9hbc2jbDU8Wx7N61b', // amb adreça d'enviament
     hrefEnviament: null as string | null,
     preventa: false,
+    notaSubscripcio: true,
     textBoto: 'Vull rebre-la',
+  },
+  {
+    nom: 'Regala un trimestre de Club Postal',
+    preu: '45€',
+    descripcio:
+      "Tres mesos de Club Postal per regalar: cada mes li arriba per correu una carta amb la manualitat del mes, els materials i les instruccions, i una il·lustració per pintar.",
+    imatges: ['/img/carta-postal-1.webp'],
+    hrefRecollida: 'https://book.stripe.com/8x28wRfFz2rJazQ2y97N61I', // regal 3 mesos, amb adreça d'enviament
+    hrefEnviament: null as string | null,
+    preventa: false,
+    textBoto: "Regala'l",
   },
 ]
 
@@ -177,10 +189,10 @@ const etiqueta =
         <span><img width="40" height="40" class="w-10 inline text-sm" src="/icons/flor.svg" alt="" /></span>
       </h2>
       <p class="mx-auto mb-10 max-w-2xl text-center">
-        La caixa la pots recollir a Tallerets (Sants) o te la fem arribar a casa per 8,90€ més: ho tries en pagar. La carta del Club Postal te l'enviem per correu.
+        La caixa la pots recollir a Tallerets (Sants) o te la fem arribar a casa per 8,90€ més: ho tries en pagar. La carta del Club Postal (i el trimestre de regal) l'enviem per correu.
       </p>
       <p class="mx-auto -mt-6 mb-10 max-w-2xl text-center font-mono text-xs uppercase tracking-widest text-red">Caixa en preventa fins al 10 de novembre · recollida a partir del 10 de desembre o enviament a casa de l’1 al 15 de desembre</p>
-      <ul class="mx-auto grid max-w-3xl gap-6 sm:grid-cols-2 items-stretch">
+      <ul class="mx-auto grid max-w-5xl gap-6 sm:grid-cols-2 lg:grid-cols-3 items-stretch">
         {perEmportar.map((p) => (
           <li class="relative flex flex-col overflow-hidden rounded-xl border-2 border-dark bg-white transition-all hover:-translate-y-1">
             {p.preventa && <span class={etiquetaPreventa}>Preventa</span>}
@@ -213,7 +225,7 @@ const etiqueta =
                   <a href={p.hrefEnviament} data-tipus="enviament" class="c-button block border-dark">Enviament +10€</a>
                 )}
               </div>
-              {p.textBoto && (
+              {p.notaSubscripcio && (
                 <p class="mt-3 text-center text-xs opacity-70">
                   Vols rebre-la cada mes? <a href="/club#quotes" class="underline">Fes-te sòcia del Club Postal</a>
                 </p>
