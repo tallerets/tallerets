@@ -8,8 +8,8 @@ fotos:
   - '/img/fotos/maquina.jpg'
   - '/img/fotos/agulles.jpg'
 links:
-  - url: 'https://buy.stripe.com/8x29AVeBv5DV8rIgoZ7N61A'
-    text: "M'apunto · dimarts 16:30"
+  - url: 'https://tally.so/r/PRzXYQ'
+    text: "Places esgotades · dimarts 16:30 · Llista d'espera"
   - url: 'https://tally.so/r/PRzXYQ'
     text: "Places esgotades · dimarts 18:30 · Llista d'espera"
   - url: 'https://tally.so/r/PRzXYQ'
