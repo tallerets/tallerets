@@ -2,7 +2,7 @@
 title: 'Crea les teves arracades de resina'
 desc: 'Descobreix el món de la joieria en resina mentre dissenyes i crees les teves pròpies arracades amb colors, pigments i formes úniques. Un taller per experimentar i crear complements fets per tu.'
 image:
-  url: '/img/t-resina.png'
+  url: '/img/t-resina.webp'
   alt: 'Arracades de resina fetes a mà'
 links:
   - url: 'https://app.zenamu.com/espai-tallerets/workshops'

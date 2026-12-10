@@ -2,7 +2,7 @@
 title: 'Broda roba, fotografies o paper'
 desc: 'Descobreix el brodat creatiu mentre personalitzes roba, intervens fotografies o experimentes brodant sobre paper. Un taller per crear, reciclar i donar una nova vida als objectes a través del fil.'
 image:
-  url: '/img/brodatfoto.jpg'
+  url: '/img/t-fotobrodat.webp'
   alt: 'Participants brodant roba i fotografies durant un taller'
 links:
   - url: 'https://app.zenamu.com/espai-tallerets/workshops'

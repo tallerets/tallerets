@@ -2,7 +2,7 @@
 title: 'Fes la teva tassa de ceràmica'
 desc: 'En aquest taller crearem una tassa de ceràmica des de zero mentre descobrim les bases del modelatge i la decoració ceràmica. Una experiència creativa per embrutar-se les mans i crear una peça única feta per tu.'
 image:
-  url: '/img/t-ceramica.png'
+  url: '/img/t-ceramica.jpeg'
   alt: 'Persones creant una tassa de ceràmica'
 links:
   - url: 'https://app.zenamu.com/espai-tallerets/workshops'

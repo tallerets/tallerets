@@ -2,7 +2,7 @@
 title: 'Crea el teu propi fanzine'
 desc: 'Retalla, escriu, dibuixa, fotocopia i crea una petita publicació feta per tu. En aquest taller descobrirem el món dels fanzines a través del collage, la il·lustració i l’autoedició.'
 image:
-  url: '/img/t-fanzine.jpg'
+  url: '/img/t-fanzin.webp'
   alt: 'Persones creant fanzines amb papers, collage i retoladors'
 links:
   - url: 'https://app.zenamu.com/espai-tallerets/workshops'

@@ -2,14 +2,14 @@
 title: 'Borda ropa, fotografías o papel'
 desc: 'Descubre el bordado creativo mientras personalizas ropa, intervienes fotografías o experimentas bordando sobre papel. Un taller para crear, reciclar y dar una nueva vida a los objetos a través del hilo.'
 image:
-  url: '/img/brodatfoto.jpg'
+  url: '/img/t-fotobrodat.webp'
   alt: 'Participantes bordando ropa y fotografías durante un taller'
 links:
   - url: 'https://app.zenamu.com/espai-tallerets/workshops'
     text: '¡Me apunto!'
 
   - url: '/contacte'
-    text: "Contáctame"
+    text: 'Contáctame'
 ---
 
 En este taller descubriremos el bordado creativo mientras experimentamos con diferentes superficies y formas de crear con hilo ✨

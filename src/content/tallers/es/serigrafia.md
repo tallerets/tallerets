@@ -2,14 +2,14 @@
 title: 'Aprende serigrafía casera'
 desc: 'Descubre una versión casera de la serigrafía para crear tus propios diseños y estampar sobre tela o papel. Un taller para experimentar, mancharse las manos y seguir estampando desde casa.'
 image:
-  url: '/img/t-serigrafia.png'
+  url: '/img/t-serigrafia.jpg'
   alt: 'Personas haciendo serigrafía artesanal'
 links:
   - url: 'https://app.zenamu.com/espai-tallerets/workshops'
     text: '¡Me apunto!'
 
   - url: '/contacte'
-    text: "Contáctame"
+    text: 'Contáctame'
 ---
 
 En este taller aprenderemos una versión casera de la técnica de serigrafía para poder crear nuestros propios diseños y estampárlos de forma fácil y artesanal ✨

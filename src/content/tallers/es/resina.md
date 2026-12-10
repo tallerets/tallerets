@@ -2,14 +2,14 @@
 title: 'Crea tus pendientes de resina'
 desc: 'Descubre el mundo de la joyería en resina mientras diseñas y creas tus propios pendientes con colores, pigmentos y formas únicas. Un taller para experimentar y crear complementos hechos por ti.'
 image:
-  url: '/img/t-resina.png'
+  url: '/img/t-resina.webp'
   alt: 'Pendientes de resina hechos a mano'
 links:
   - url: 'https://app.zenamu.com/espai-tallerets/workshops'
     text: '¡Me apunto!'
 
   - url: '/contacte'
-    text: "Contáctame"
+    text: 'Contáctame'
 ---
 
 En este taller descubriremos el mundo de la joyería en resina mientras creamos nuestros propios pendientes desde cero ✨

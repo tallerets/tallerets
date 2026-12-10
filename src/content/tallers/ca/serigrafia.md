@@ -2,7 +2,7 @@
 title: 'Aprèn serigrafia casolana'
 desc: 'Descobreix una versió casolana de la serigrafia per crear els teus propis dissenys i estampar sobre tela o paper. Un taller per experimentar, embrutar-se les mans i continuar estampant des de casa.'
 image:
-  url: '/img/t-serigrafia.png'
+  url: '/img/t-serigrafia.jpg'
   alt: 'Persones fent serigrafia artesanal'
 links:
   - url: 'https://app.zenamu.com/espai-tallerets/workshops'

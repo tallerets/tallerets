@@ -2,14 +2,14 @@
 title: 'Crea tu propio fanzine'
 desc: 'Recorta, escribe, dibuja, fotocopia y crea una pequeña publicación hecha por ti. En este taller descubriremos el mundo de los fanzines a través del collage, la ilustración y la autoedición.'
 image:
-  url: '/img/t-fanzine.jpg'
+  url: '/img/t-fanzin.webp'
   alt: 'Personas creando fanzines con papeles, collage y rotuladores'
 links:
   - url: 'https://app.zenamu.com/espai-tallerets/workshops'
     text: '¡Me apunto!'
 
   - url: '/contacte'
-    text: "Contáctame"
+    text: 'Contáctame'
 ---
 
 En este taller crearemos nuestro propio fanzine desde cero mientras experimentamos con collage, ilustración, fotografía, escritura y autoedición ✂️📚

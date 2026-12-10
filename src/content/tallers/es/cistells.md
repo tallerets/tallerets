@@ -1,49 +1,49 @@
 ---
-title: 'Aprèn cistelleria amb espart'
-desc: 'Descobreix les tècniques bàsiques de la cistelleria tradicional mentre crees un petit cistell d’espart amb les teves mans. Un taller tranquil per connectar amb els materials naturals i el ritme artesanal.'
+title: 'Aprende cestería de esparto'
+desc: 'Descubre las técnicas básicas de la cestería tradicional mientras creas un pequeño cesto de esparto con tus propias manos. Un taller tranquilo para conectar con los materiales naturales y el ritmo artesanal.'
 image:
-  url: '/img/t-cistelleria.jpg'
-  alt: 'Persones fent cistelleria amb espart'
+  url: '/img/t-cistell.webp'
+  alt: 'Imágen de un cesto de esparto sobre una superfície cubierta por un mantel de cuadros verde.'
 links:
   - url: 'https://app.zenamu.com/espai-tallerets/workshops'
-    text: "M'apunto!"
+    text: 'Me apunto!'
 
   - url: '/contacte'
-    text: "Contacta'm"
+    text: 'Contacta'
 ---
 
-En aquest taller descobrirem el món de la cistelleria tradicional mentre aprenem a treballar l’espart per crear un petit cistell fet completament per tu 🌾✨
+En este taller descubriremos el mundo de la cestería tradicional mientras aprendemos a trabajar el esparto para crear una pequeña cesta hecha completamente por ti 🌾✨
 
-Aprendrem les tècniques bàsiques d’entrellaçat i construcció mentre experimentem amb un material natural i artesanal que ens convida a treballar amb calma i paciència.
+Aprenderemos las técnicas básicas del entrelazado y la construcción mientras experimentamos con un material natural y artesanal que nos invita a trabajar con calma y paciencia.
 
-No cal experiència prèvia, la idea és connectar amb el procés, crear amb les mans i passar una estona tranquil·la i creativa.
+No hace falta experiencia previa, la idea es conectar con el proceso, crear con las manos y pasar un rato tranquilo y creativo.
 
-Tindràs acompanyament durant tot el taller perquè puguis aprendre al teu ritme i entendre pas a pas com donar forma al teu cistell.
+Tendrás acompañamiento durante todo el taller para que puedas aprender a tu ritmo y entender paso a paso cómo dar forma a tu cesta.
 
-Marxaràs amb un petit cistell d’espart fet per tu 💛
+Marcharás con una pequeña cesta de esparto hecha por ti 💛
 
-Tots els materials estan inclosos.
+Todos los materiales están incluidos.
 
 ---
 
-## Preguntes freqüents
+## Preguntas frecuentes
 
-### Necessito experiència?
+### ¿Necesito experiencia?
 
-No! El taller està pensat perquè qualsevol persona pugui venir a experimentar i aprendre des de zero.
+¡No! El taller está pensado para que cualquier persona pueda venir a experimentar y aprender desde cero.
 
-### És per a totes les edats?
+### ¿Es para todas las edades?
 
-Sí! És un taller obert a totes les edats.
+¡Sí! Es un taller abierto a todas las edades.
 
-### He de portar alguna cosa?
+### ¿Tengo que llevar algo?
 
-No, tots els materials estan inclosos.
+No, todos los materiales están incluidos.
 
-### M’emportaré el cistell acabat?
+### ¿Me llevaré la cesta terminada?
 
-Sí! Marxaràs amb el teu petit cistell d’espart fet per tu.
+¡Sí! Marcharás con tu pequeño cesto de esparto hecho por ti.
 
-### Què farem exactament?
+### ¿Qué haremos exactamente?
 
-Aprendrem tècniques bàsiques de cistelleria i treball amb espart mentre creem un petit cistell artesanal.
+Aprenderemos técnicas básicas de cestería y trabajo con esparto mientras creamos una pequeña cesta artesanal.

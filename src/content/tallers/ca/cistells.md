@@ -2,7 +2,7 @@
 title: 'Aprèn cistelleria amb espart'
 desc: 'Descobreix les tècniques bàsiques de la cistelleria tradicional mentre crees un petit cistell d’espart amb les teves mans. Un taller tranquil per connectar amb els materials naturals i el ritme artesanal.'
 image:
-  url: '/img/t-cistelleria.jpg'
+  url: '/img/t-cistell.webp'
   alt: 'Persones fent cistelleria amb espart'
 links:
   - url: 'https://app.zenamu.com/espai-tallerets/workshops'

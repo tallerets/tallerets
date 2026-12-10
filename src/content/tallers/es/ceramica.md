@@ -2,7 +2,7 @@
 title: 'Haz tu propia taza de cerámica'
 desc: 'En este taller crearemos una taza de cerámica desde cero mientras descubrimos las bases del modelado y la decoración cerámica. Una experiencia creativa para ensuciarse las manos y crear una pieza única hecha por ti.'
 image:
-  url: '/img/t-ceramica.png'
+  url: '/img/t-ceramica.jpeg'
   alt: 'Personas creando una taza de cerámica'
 links:
   - url: 'https://app.zenamu.com/espai-tallerets/workshops'
