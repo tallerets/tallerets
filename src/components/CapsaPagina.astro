@@ -1,0 +1,123 @@
+---
+// Pàgina de la capsa regal "Una pausa per crear" (CA i ES).
+import Layout from '../layouts/BaseLayout.astro'
+import Header from '../components/Header/Header.astro'
+import Footer from '../components/Footer.astro'
+import Galeria from '../components/Galeria.astro'
+import { capsa, capsaImatges, capsaLinks } from '../data/capsa'
+
+const { lang = 'ca' } = Astro.props as { lang?: 'ca' | 'es' }
+const t = capsa[lang]
+const contacte = lang === 'es' ? '/es/contacte' : '/contacte'
+const condicions = lang === 'es' ? '/es/legal/condicions' : '/legal/condicions'
+const etiqueta =
+  'inline-block -rotate-2 bg-[#F2E9B1] px-3 py-1 font-mono text-xs uppercase tracking-widest text-[#6F2118]'
+---
+
+<Layout title={t.seo} description={t.desc}>
+  <Header className="bg-soft text-dark relative" />
+  <main class="pb-20">
+    <!-- ── Capçalera ────────────────────────────────────────── -->
+    <section class="page-padding mx-auto grid max-w-6xl items-center gap-10 pt-4 md:grid-cols-2">
+      <div class="overflow-hidden rounded-xl border-4 border-dark bg-[#F2E9B1]">
+        <Galeria imatges={capsaImatges} alt={t.titol} aspect="aspect-[3/4]" />
+      </div>
+      <div>
+        <span class={etiqueta}>{lang === 'es' ? 'Regala creatividad' : 'Regala creativitat'}</span>
+        <h1 class="mt-4 text-4xl font-[500] leading-tight md:text-5xl">{t.titol}</h1>
+        <p class="mt-4 text-lg md:text-xl">{t.intro}</p>
+
+        <ul class="mt-8 grid gap-4 sm:grid-cols-2">
+          {
+            t.opcions.map((o, i) => (
+              <li
+                class={`flex flex-col rounded-xl border-2 bg-white p-5 ${i === 1 ? 'border-red shadow-lg' : 'border-dark'}`}
+              >
+                <h2 class="text-xl font-[500]">{o.nom}</h2>
+                <p class={`mt-1 text-5xl font-[300] ${i === 1 ? 'text-red' : ''}`}>{o.preu}</p>
+                <p class="mt-3 flex-1 border-t-2 border-dashed border-soft pt-3 text-sm">{o.detall}</p>
+                <a
+                  href={capsaLinks[o.id as 'un' | 'dos'] || contacte}
+                  class={`c-button mt-4 block ${i === 1 ? 'border-red bg-red text-soft hover:bg-transparent hover:text-red' : 'border-dark'}`}
+                >
+                  {t.boto}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+        <p class="mt-4 text-sm opacity-80">{t.entrega}</p>
+      </div>
+    </section>
+
+    <!-- ── Els 12 tallers ───────────────────────────────────── -->
+    <section class="page-padding mx-auto mt-20 max-w-6xl">
+      <h2 class="text-center text-3xl font-[500] md:text-4xl">
+        {t.tallersTitol}
+        <img width="40" height="40" class="inline w-10" src="/icons/flor.svg" alt="" />
+      </h2>
+      <ol class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {
+          t.tallers.map((tl, i) => (
+            <li class="flex gap-4 rounded-xl border-2 border-dashed border-dark bg-white p-4">
+              <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-red font-mono text-sm text-soft">
+                {i + 1}
+              </span>
+              <div>
+                <h3 class="text-lg font-[500] leading-tight">{tl.nom}</h3>
+                <p class="mt-1 text-sm opacity-80">{tl.text}</p>
+              </div>
+            </li>
+          ))
+        }
+      </ol>
+    </section>
+
+    <!-- ── Com funciona + detalls ───────────────────────────── -->
+    <section class="page-padding mx-auto mt-20 grid max-w-6xl items-start gap-10 md:grid-cols-[1fr_auto]">
+      <div class="space-y-12">
+        <div>
+          <h2 class="text-3xl font-[500] md:text-4xl">{t.comTitol}</h2>
+          <ol class="mt-6 space-y-4">
+            {
+              t.com.map((pas, i) => (
+                <li class="flex gap-4 text-lg">
+                  <span class="font-mono text-2xl text-red">{i + 1}</span>
+                  <span>{pas}</span>
+                </li>
+              ))
+            }
+          </ol>
+        </div>
+        <div class="rounded-xl border-2 border-dashed border-red bg-[#F2E9B1] p-6 text-[#6F2118]">
+          <h2 class="text-2xl font-[500]">{t.detallsTitol}</h2>
+          <ul class="mt-4 space-y-2">
+            {
+              t.detalls.map((d) => (
+                <li class="relative pl-7">
+                  <span class="absolute left-0 top-0 text-red">✿</span>
+                  {d}
+                </li>
+              ))
+            }
+          </ul>
+          <p class="mt-4 text-sm">
+            {t.condicions} <a href={condicions} class="underline">tallerets.com/legal/condicions</a>.
+          </p>
+          <a href={contacte} class="c-button mt-6 inline-block border-[#6F2118] text-[#6F2118]">{t.dubtes}</a>
+        </div>
+      </div>
+      <figure class="mx-auto w-full max-w-sm">
+        <img
+          src="/img/capsa/il-lustracio-santscel.png"
+          alt=""
+          class="w-full rounded-xl border-2 border-dark bg-white"
+          loading="lazy"
+          decoding="async"
+        />
+        <figcaption class="mt-2 text-sm italic opacity-70">{t.il}</figcaption>
+      </figure>
+    </section>
+  </main>
+  <Footer />
+</Layout>

@@ -14,6 +14,8 @@ import Header from '../components/Header/Header.astro'
 import Footer from '../components/Footer.astro'
 import Galeria from '../components/Galeria.astro'
 import { caixes, caixaComu } from '../data/caixes'
+import { capsa, capsaImatges, capsaLinks } from '../data/capsa'
+const capsaT = capsa.ca
 
 // ── Targeta regal ──────────────────────────────────────────────────
 const imatgesTargeta = ['/img/targeta-regal-1.webp', '/img/targeta-regal-2.webp']
@@ -141,6 +143,30 @@ const etiqueta =
         Per regalar o per regalar-te: una estona de crear amb les mans, a
         Tallerets o a casa teva.
       </p>
+    </section>
+
+    <!-- ── Capsa regal ──────────────────────────────────────── -->
+    <section id="capsa" class="page-padding my-8 lg:my-16">
+      <div class="mx-auto grid max-w-5xl items-center gap-8 overflow-hidden rounded-xl border-2 border-red bg-white shadow-lg md:grid-cols-2">
+        <a href="/capsa" class="block h-full">
+          <Galeria imatges={capsaImatges} alt={capsaT.titol} aspect="aspect-[3/4]" />
+        </a>
+        <div class="p-6 md:pr-10">
+          <span class="inline-block -rotate-2 bg-red px-3 py-1 font-mono text-xs uppercase tracking-wider text-soft">Novetat</span>
+          <h2 class="mt-3 text-3xl font-[500] md:text-4xl">{capsaT.titol}</h2>
+          <p class="mt-3">Una capsa amb 12 tallers creatius per escollir. Qui la rep tria el que més li agradi i ve a fer-lo a Tallerets.</p>
+          <ul class="mt-6 grid gap-3 sm:grid-cols-2">
+            {capsaT.opcions.map((o) => (
+              <li class="rounded-lg border-2 border-dashed border-dark p-4">
+                <p class="font-[500] leading-tight">{o.nom}</p>
+                <p class="mt-1 text-3xl font-[300]">{o.preu}</p>
+                <a href={capsaLinks[o.id as 'un' | 'dos'] || '/capsa'} class="c-button mt-3 block border-red bg-red text-soft hover:bg-transparent hover:text-red">{capsaT.boto}</a>
+              </li>
+            ))}
+          </ul>
+          <a href="/capsa" class="mt-4 inline-block text-sm underline">Veure els 12 tallers i com funciona</a>
+        </div>
+      </div>
     </section>
 
     <!-- ── Targeta regal ────────────────────────────────────── -->
