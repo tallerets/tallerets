@@ -18,6 +18,8 @@ Para los talleres con reserva individual: Si necesitas cancelar tu plaza, avísa
 
 Para los talleres a medida: El 50 % del importe de la reserva no es reembolsable.
 
+Para suscripciones mensuales o cuotas de socia: si no vienes el día, no se puede recuperar. No se permite cancelar la mensualidad pasado el día 20 del mes.
+
 **Caja regalo «Una pausa per crear»**
 
 La caja es válida durante 6 meses desde el día de la compra. Solo se puede canjear por los talleres de la lista ([www.tallerets.com/capsa](/es/capsa)), según disponibilidad. Una vez reservada la fecha del taller y canjeado el vale, no se podrá cancelar ni cambiar de día.
