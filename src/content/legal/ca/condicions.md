@@ -20,6 +20,10 @@ Per a tallers a mida: 50% de la reserva no reemborsable.
 
 Per a suscrpcions mensuals o quotes de sòcia: si no vens el dia, no es pot recuperar. No es permet cancel·lar la mensualitat passat el dia 20 del mes.
 
+**Capsa regal «Una pausa per crear»**
+
+La capsa és vàlida durant 6 mesos des del dia de la compra. Només es pot bescanviar pels tallers de la llista ([www.tallerets.com/capsa](/capsa)), segons disponibilitat. Un cop reservada la data del taller i bescanviat el val, no es podrà cancel·lar ni canviar de dia.
+
 **Dret d'admissió**
 
 Tallerets es reserva el dret d'admissió a qualsevol de les activitats.
