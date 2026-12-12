@@ -40,7 +40,7 @@ const etiqueta =
                   href={capsaLinks[o.id as 'un' | 'dos'] || contacte}
                   class={`c-button mt-4 block ${i === 1 ? 'border-red bg-red text-soft hover:bg-transparent hover:text-red' : 'border-dark'}`}
                 >
-                  {t.boto}
+                  {capsaLinks[o.id as 'un' | 'dos'] ? t.boto : t.botoSenseLink}
                 </a>
               </li>
             ))

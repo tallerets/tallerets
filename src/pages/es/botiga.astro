@@ -154,7 +154,7 @@ const etiqueta =
               <li class="rounded-lg border-2 border-dashed border-dark p-4">
                 <p class="font-[500] leading-tight">{o.nom}</p>
                 <p class="mt-1 text-3xl font-[300]">{o.preu}</p>
-                <a href={capsaLinks[o.id as 'un' | 'dos'] || '/es/capsa'} class="c-button mt-3 block border-red bg-red text-soft hover:bg-transparent hover:text-red">{capsaT.boto}</a>
+                <a href={capsaLinks[o.id as 'un' | 'dos'] || '/es/contacte'} class="c-button mt-3 block border-red bg-red text-soft hover:bg-transparent hover:text-red">{capsaLinks[o.id as 'un' | 'dos'] ? capsaT.boto : capsaT.botoSenseLink}</a>
               </li>
             ))}
           </ul>

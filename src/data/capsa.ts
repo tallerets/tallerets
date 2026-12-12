@@ -21,6 +21,7 @@ export const capsa = {
       { id: 'dos', nom: 'Capsa per a 2 tallers', preu: '75€', detall: 'Dos tallers, o un mateix taller per a dues persones.' },
     ],
     boto: 'La vull',
+    botoSenseLink: 'Demana-la',
     entrega: "La pots recollir a Tallerets (Sants) o te la fem arribar a casa per correu amb un petit cost d'enviament: ho tries en pagar.",
     tallersTitol: 'Els 12 tallers per escollir',
     tallers: [
@@ -67,6 +68,7 @@ export const capsa = {
       { id: 'dos', nom: 'Caja para 2 talleres', preu: '75€', detall: 'Dos talleres, o un mismo taller para dos personas.' },
     ],
     boto: 'La quiero',
+    botoSenseLink: 'Pídela',
     entrega: 'Puedes recogerla en Tallerets (Sants) o te la enviamos a casa por correo con un pequeño coste de envío: lo eliges al pagar.',
     tallersTitol: 'Los 12 talleres para elegir',
     tallers: [
