@@ -7,7 +7,7 @@ export const capsaLinks = {
   dos: '', // TODO: Payment Link Stripe · capsa 2 tallers (75€)
 }
 
-export const capsaImatges = ['/img/capsa/capsa-caixes.jpg', '/img/capsa/llibret.jpg']
+export const capsaImatges = ['/img/capsa/capsa-pausa.jpg', '/img/capsa/llibret.jpg']
 
 export const capsa = {
   ca: {
