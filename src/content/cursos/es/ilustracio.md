@@ -8,8 +8,8 @@ fotos:
   - '/img/fotos/pintura.jpg'
   - '/img/fotos/retrats.jpg'
 links:
-  - url: 'https://buy.stripe.com/eVq3cx0KFfev7nE1u57N61D'
-    text: "¡Me apunto!"
+  - url: 'https://tally.so/r/PRzXYQ'
+    text: "Plazas agotadas · Apúntate a la lista de espera"
   - url: 'https://tally.so/r/PRzXYQ'
     text: "Lista de espera"
   - url: '/es/contacte'
