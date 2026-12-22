@@ -7,6 +7,8 @@ import Layout from '../layouts/BaseLayout.astro'
 import Header from '../components/Header/Header.astro'
 import Footer from '../components/Footer.astro'
 import Galeria from '../components/Galeria.astro'
+import AvisFira from '../components/AvisFira.astro'
+import { textEntrega } from '../data/entregues'
 import { caixes, caixaComu, ambCaixa } from '../data/caixes'
 
 const lang = 'ca'
@@ -40,11 +42,10 @@ const etiquetaPreventa =
         <span>Recollida a Sants (gratis)</span>
         <span>Enviament a casa +{caixaComu.enviament}</span>
       </div>
-      {caixaComu.preventa && (
-        <p class="mx-auto mt-3 max-w-2xl font-mono text-xs uppercase tracking-widest text-red">
-          Preventa fins al 10 de novembre · recollida a partir del 10 de desembre o enviament a casa de l’1 al 15 de desembre
-        </p>
-      )}
+      <p class="mx-auto mt-3 max-w-2xl font-mono text-xs uppercase tracking-widest text-red">
+        {textEntrega.ca}
+      </p>
+      <AvisFira lang="ca" tipus="caixes" class="mt-6" />
     </section>
 
     <!-- ── Caixes ───────────────────────────────────────────── -->

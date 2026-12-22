@@ -11,7 +11,7 @@ export const caixaComu = {
   enviament: '8,90€',
   // Els enllaços de pagament són a cada caixa (href): a Stripe es tria recollida o enviament,
   // així a Stripe es veu quantes se'n venen de cada una.
-  preventa: true, // posa-ho a false quan ja hi hagi estoc
+  preventa: false, // true = etiqueta «Preventa» a les fotos
   imatgesGenerals: ['/img/caixa-producte.webp?v=2', '/img/caixa-0.webp'],
 }
 
