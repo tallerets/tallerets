@@ -79,6 +79,7 @@ const perEmportar = [
 // ── Calendario (va en la sección de camisetas) ─────────────────────
 const calendari = {
   nom: 'Calendario Tallerets 2027',
+  descripcio: "Para acompañarte todo el año con pequeños placeres del día a día.",
   preu: '15€',
   imatges: ['/img/calendari-1.webp', '/img/calendari-2.webp'],
   href: 'https://buy.stripe.com/28E14pdxrd6n6jA2y97N61o', // a Stripe es tria recollida o enviament
@@ -272,7 +273,8 @@ const etiqueta =
           {calendari.preventa && <span class={etiquetaPreventa}>Preventa</span>}
           <Galeria imatges={calendari.imatges} alt={calendari.nom} placeholder={calendari.nom} placeholderClass="bg-[#F2E9B1] text-[#6F2118]" />
           <div class="flex flex-1 flex-col p-5">
-            <h3 class="flex-1 text-lg font-[500] leading-snug">{calendari.nom}</h3>
+            <h3 class="text-lg font-[500] leading-snug">{calendari.nom}</h3>
+            <p class="mt-2 flex-1 text-sm">{calendari.descripcio}</p>
             <p class="mt-1 text-3xl font-[300]">{calendari.preu}</p>
             <a href={calendari.href} class="c-button mt-4 block border-dark">Lo quiero</a>
           </div>
