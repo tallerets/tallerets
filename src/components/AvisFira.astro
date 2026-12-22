@@ -1,0 +1,28 @@
+---
+// Avís de la fira (textos i data de fi a src/data/entregues.ts).
+import { avisFira, fiFira } from '../data/entregues'
+interface Props {
+  lang: 'ca' | 'es'
+  tipus: 'samarretes' | 'caixes'
+  class?: string
+}
+const { lang, tipus, class: classe = '' } = Astro.props
+const t = avisFira[lang]
+const p = t[tipus]
+const href = `https://wa.me/34623951815?text=${encodeURIComponent(p.missatge)}`
+---
+
+<div
+  data-avis-fira={fiFira}
+  class={`mx-auto max-w-2xl rounded-xl border-2 border-dashed border-[#6F2118] bg-[#F2E9B1] p-5 text-center text-[#6F2118] ${classe}`}
+>
+  <p class="text-xl font-[500] leading-snug">{t.titol}</p>
+  <p class="mt-1 font-mono text-xs uppercase tracking-wider">{t.quan}</p>
+  <p class="mt-3">{p.text} <a href={href} class="font-[500] underline">{p.enllac}</a>.</p>
+</div>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-avis-fira]').forEach((avis) => {
+    if (Date.now() > Date.parse(avis.dataset.avisFira ?? '')) avis.remove()
+  })
+</script>

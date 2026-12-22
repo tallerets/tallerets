@@ -13,6 +13,8 @@ import Layout from '../layouts/BaseLayout.astro'
 import Header from '../components/Header/Header.astro'
 import Footer from '../components/Footer.astro'
 import Galeria from '../components/Galeria.astro'
+import AvisFira from '../components/AvisFira.astro'
+import { textEntrega } from '../data/entregues'
 import { caixes, caixaComu } from '../data/caixes'
 import { capsa, capsaImatges, capsaLinks } from '../data/capsa'
 const capsaT = capsa.ca
@@ -86,12 +88,12 @@ const calendari = {
   preu: '15€',
   imatges: ['/img/calendari-1.webp', '/img/calendari-2.webp'],
   href: 'https://buy.stripe.com/28E14pdxrd6n6jA2y97N61o', // a Stripe es tria recollida o enviament
-  preventa: true,
+  preventa: false,
 }
 
 // ── Samarretes ─────────────────────────────────────────────────────
 const preuSamarreta = '25€'
-const samarretesPreventa = true
+const samarretesPreventa = false
 const samarretes = [
   {
     nom: 'El barri, per al barri',
@@ -114,9 +116,6 @@ const samarretes = [
     href: 'https://buy.stripe.com/cNi6oJ50V6HZ9vM1u57N61s',
   },
 ]
-
-// Preventa: posa-ho a false (o esborra la línia de la data) quan ja hi hagi estoc.
-const dataPreventa = 'Preventa fins al 10 de novembre · recollida a partir del 10 de desembre o enviament a casa de l’1 al 15 de desembre'
 
 const etiquetaPreventa =
   'absolute top-3 left-3 z-[1] -rotate-3 bg-red px-3 py-1 font-mono text-xs uppercase tracking-wider text-soft'
@@ -217,7 +216,8 @@ const etiqueta =
       <p class="mx-auto mb-10 max-w-2xl text-center">
         La caixa la pots recollir a Tallerets (Sants) o te la fem arribar a casa per 8,90€ més: ho tries en pagar. La carta del Club Postal (i el trimestre de regal) l'enviem per correu.
       </p>
-      <p class="mx-auto -mt-6 mb-10 max-w-2xl text-center font-mono text-xs uppercase tracking-widest text-red">Caixa en preventa fins al 10 de novembre · recollida a partir del 10 de desembre o enviament a casa de l’1 al 15 de desembre</p>
+      <p class="mx-auto -mt-6 mb-6 max-w-2xl text-center font-mono text-xs uppercase tracking-widest text-red">{textEntrega.ca}</p>
+      <AvisFira lang="ca" tipus="caixes" class="mb-10" />
       <ul class="mx-auto grid max-w-5xl gap-6 sm:grid-cols-2 lg:grid-cols-3 items-stretch">
         {perEmportar.map((p) => (
           <li class="relative flex flex-col overflow-hidden rounded-xl border-2 border-dark bg-white transition-all hover:-translate-y-1">
@@ -271,7 +271,8 @@ const etiqueta =
       <p class="mx-auto mb-10 max-w-2xl text-center">
         Porta Tallerets i el barri posats, i tingues tot l'any una mica de taller a casa.
       </p>
-      <p class="mx-auto -mt-6 mb-10 max-w-2xl text-center font-mono text-xs uppercase tracking-widest text-red">{dataPreventa}</p>
+      <p class="mx-auto -mt-6 mb-6 max-w-2xl text-center font-mono text-xs uppercase tracking-widest text-red">{textEntrega.ca}</p>
+      <AvisFira lang="ca" tipus="samarretes" class="mb-10" />
       <ul class="mx-auto grid max-w-6xl gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 items-stretch">
         <li class="relative flex flex-col overflow-hidden rounded-xl border-2 border-red bg-white transition-all hover:-translate-y-1">
           {calendari.preventa && <span class={etiquetaPreventa}>Preventa</span>}
