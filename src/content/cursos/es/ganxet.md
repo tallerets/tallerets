@@ -11,8 +11,8 @@ fotos:
   - '/img/fotos/ganxet-chal.jpg'
   - '/img/fotos/ganxet-granny.jpg'
 links:
-  - url: 'https://buy.stripe.com/cNi6oJdxr1nF6jA0q17N61C'
-    text: "¡Me apunto!"
+  - url: 'https://tally.so/r/PRzXYQ'
+    text: "Plazas agotadas · Apúntate a la lista de espera"
   - url: 'https://tally.so/r/PRzXYQ'
     text: "Lista de espera"
   - url: '/es/contacte'
