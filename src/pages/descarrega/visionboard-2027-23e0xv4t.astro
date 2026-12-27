@@ -1,0 +1,75 @@
+---
+// Pàgina de descàrrega del Kit visionboard 2027.
+// Només s'hi arriba després de pagar (el Payment Link de Stripe redirigeix aquí).
+// No s'enllaça enlloc i no s'indexa. Si canvies el codi de l'adreça, canvia
+// també la redirecció del Payment Link a Stripe.
+import Layout from '../../layouts/BaseLayout.astro'
+import Header from '../../components/Header/Header.astro'
+import Footer from '../../components/Footer.astro'
+import { contacts } from '../../data/contact'
+
+const pdf = '/descarregues/23e0xv4t/visionboard-2027-tallerets.pdf'
+const whatsapp = `https://wa.me/34${contacts.mobile.replace(/\s/g, '')}`
+---
+
+<Layout
+  title="Gràcies! Descarrega el teu kit del visionboard 2027 · Tallerets"
+  description="Descarrega el Kit per fer el visionboard 2027 de Tallerets."
+  noindex
+>
+  <Header className="bg-soft text-dark relative" />
+  <main class="page-padding mx-auto max-w-2xl py-8 lg:py-16">
+    <section class="text-center">
+      <h1 class="text-4xl md:text-6xl md:leading-tight font-[500]">
+        Gràcies!
+        <span><img width="48" height="48" class="w-12 inline text-sm" src="/icons/flor.svg" alt="" /></span>
+      </h1>
+      <p class="mt-4 text-lg md:text-xl">
+        Aquí tens el teu <strong>Kit per fer el visionboard 2027</strong>. Descarrega'l ara i guarda'l on el trobis.
+      </p>
+      <img src="/img/visionboard-1.webp" alt="Portada del kit: el meu visionboard o com imaginar el 2027" width="1600" height="1200" class="mx-auto mt-8 w-full rounded-xl border-2 border-dark" />
+      <a href={pdf} download class="c-button mt-8 inline-block border-dark bg-white">Descarrega el PDF</a>
+      <p class="mt-2 text-xs opacity-70">PDF · 8 làmines · uns 9 MB</p>
+    </section>
+
+    <section class="mt-14 border-t-2 border-dashed border-dark/20 pt-10">
+      <h2 class="text-2xl md:text-3xl font-[500]">Com fer el teu visionboard</h2>
+      <ol class="mt-6 list-decimal space-y-4 pl-6">
+        <li>
+          <strong>Imprimeix-lo.</strong> Les làmines estan pensades en format gran (A3), però també les pots imprimir en A4: tria «Ajusta a la pàgina» a la impressora. Si pots, fes-ho en paper una mica gruixut.
+        </li>
+        <li>
+          <strong>Prepara els materials.</strong> Tisores, cola o cinta adhesiva, retoladors o colors i revistes, fotos o papers per retallar.
+        </li>
+        <li>
+          <strong>Mira enrere.</strong> Comença per les làmines del 2026: què has fet aquest any i què ha anat bé, i què et quedes i què deixes enrere.
+        </li>
+        <li>
+          <strong>Imagina el 2027.</strong> Omple «Aquest any vull…» i «El meu dia ideal» amb paraules, dibuixos i retalls. No cal que quedi perfecte: es tracta de veure-ho.
+        </li>
+        <li>
+          <strong>Baixa-ho a terra.</strong> Apunta les petites coses que pots començar a fer ja, per acostar-te al que has imaginat.
+        </li>
+        <li>
+          <strong>Penja-ho.</strong> Posa el visionboard i el calendari 2027 en un lloc on els vegis cada dia.
+        </li>
+      </ol>
+      <p class="mt-8">
+        Si el fas, ens encantarà veure'l: etiqueta'ns a Instagram a
+        <a href={contacts.instagramUrl} class="underline">@{contacts.instagramId}</a>.
+      </p>
+    </section>
+
+    <section class="mt-10 rounded-xl border-2 border-dark bg-white p-6">
+      <h2 class="text-xl font-[500]">No se t'ha descarregat?</h2>
+      <p class="mt-2 text-sm">
+        Escriu-nos a <a href={`mailto:${contacts.email}?subject=Kit visionboard 2027`} class="underline">{contacts.email}</a>
+        o per <a href={whatsapp} class="underline">WhatsApp ({contacts.mobile})</a> i te l'enviem.
+      </p>
+      <p class="mt-4 text-xs opacity-70">
+        ¿Prefieres las instrucciones en castellano? Escríbenos y te ayudamos. · El kit és per a ús personal: si el vols compartir, passa'ls l'enllaç de la <a href="/botiga#descarregables" class="underline">botiga</a>. Gràcies!
+      </p>
+    </section>
+  </main>
+  <Footer />
+</Layout>
